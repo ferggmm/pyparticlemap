@@ -1,0 +1,8 @@
+Falso error en la librería PySide2:
+Abrir terminal del proyecto
+Escribir lo siguietne: pylint --generate-rcfile > .pylintrc
+Buscar sección "[MASTER]"
+Escribir dentro: extension-pkg-whitelist=PySide2
+----------------------------------------------------------------
+pyside2-uic mainwindow.ui > ui_mainwindow.py
+----------------------------------------------------------------
